@@ -1,0 +1,3 @@
+Vinay,Laptop x 4, Total: ₹240000.0
+Vinay,T-Shirt x 2, Total: ₹1600.0
+Surya Vinay,Jacket x 4, Total: ₹12000.0
